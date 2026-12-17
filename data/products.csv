@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_price
+P0001,Electronics Item 1,Electronics,16184.0
+P0002,Electronics Item 2,Electronics,1866.0
+P0003,Electronics Item 3,Electronics,4305.0
+P0004,Electronics Item 4,Electronics,886.0
+P0005,Electronics Item 5,Electronics,825.0
+P0006,Electronics Item 6,Electronics,9071.0
+P0007,Electronics Item 7,Electronics,1202.0
+P0008,Electronics Item 8,Electronics,5272.0
+P0009,Electronics Item 9,Electronics,8780.0
+P0010,Electronics Item 10,Electronics,894.0
+P0011,Electronics Item 11,Electronics,3749.0
+P0012,Electronics Item 12,Electronics,8429.0
+P0013,Electronics Item 13,Electronics,17104.0
+P0014,Electronics Item 14,Electronics,2241.0
+P0015,Electronics Item 15,Electronics,22877.0
+P0016,Electronics Item 16,Electronics,14640.0
+P0017,Electronics Item 17,Electronics,7511.0
+P0018,Electronics Item 18,Electronics,3083.0
+P0019,Electronics Item 19,Electronics,9249.0
+P0020,Electronics Item 20,Electronics,13279.0
+P0021,Fashion Item 1,Fashion,658.0
+P0022,Fashion Item 2,Fashion,3926.0
+P0023,Fashion Item 3,Fashion,3157.0
+P0024,Fashion Item 4,Fashion,1055.0
+P0025,Fashion Item 5,Fashion,1951.0
+P0026,Fashion Item 6,Fashion,1166.0
+P0027,Fashion Item 7,Fashion,2153.0
+P0028,Fashion Item 8,Fashion,2555.0
+P0029,Fashion Item 9,Fashion,319.0
+P0030,Fashion Item 10,Fashion,368.0
+P0031,Fashion Item 11,Fashion,717.0
+P0032,Fashion Item 12,Fashion,3231.0
+P0033,Fashion Item 13,Fashion,842.0
+P0034,Fashion Item 14,Fashion,2989.0
+P0035,Fashion Item 15,Fashion,994.0
+P0036,Fashion Item 16,Fashion,634.0
+P0037,Fashion Item 17,Fashion,3092.0
+P0038,Fashion Item 18,Fashion,1282.0
+P0039,Fashion Item 19,Fashion,763.0
+P0040,Fashion Item 20,Fashion,337.0
+P0041,Home & Kitchen Item 1,Home & Kitchen,367.0
+P0042,Home & Kitchen Item 2,Home & Kitchen,405.0
+P0043,Home & Kitchen Item 3,Home & Kitchen,885.0
+P0044,Home & Kitchen Item 4,Home & Kitchen,2051.0
+P0045,Home & Kitchen Item 5,Home & Kitchen,726.0
+P0046,Home & Kitchen Item 6,Home & Kitchen,314.0
+P0047,Home & Kitchen Item 7,Home & Kitchen,626.0
+P0048,Home & Kitchen Item 8,Home & Kitchen,1031.0
+P0049,Home & Kitchen Item 9,Home & Kitchen,7789.0
+P0050,Home & Kitchen Item 10,Home & Kitchen,976.0
+P0051,Home & Kitchen Item 11,Home & Kitchen,341.0
+P0052,Home & Kitchen Item 12,Home & Kitchen,1873.0
+P0053,Home & Kitchen Item 13,Home & Kitchen,6055.0
+P0054,Home & Kitchen Item 14,Home & Kitchen,3820.0
+P0055,Home & Kitchen Item 15,Home & Kitchen,4535.0
+P0056,Home & Kitchen Item 16,Home & Kitchen,6238.0
+P0057,Home & Kitchen Item 17,Home & Kitchen,2270.0
+P0058,Home & Kitchen Item 18,Home & Kitchen,7860.0
+P0059,Home & Kitchen Item 19,Home & Kitchen,281.0
+P0060,Home & Kitchen Item 20,Home & Kitchen,4513.0
+P0061,Beauty Item 1,Beauty,1672.0
+P0062,Beauty Item 2,Beauty,1978.0
+P0063,Beauty Item 3,Beauty,576.0
+P0064,Beauty Item 4,Beauty,1376.0
+P0065,Beauty Item 5,Beauty,260.0
+P0066,Beauty Item 6,Beauty,819.0
+P0067,Beauty Item 7,Beauty,411.0
+P0068,Beauty Item 8,Beauty,803.0
+P0069,Beauty Item 9,Beauty,1004.0
+P0070,Beauty Item 10,Beauty,398.0
+P0071,Beauty Item 11,Beauty,276.0
+P0072,Beauty Item 12,Beauty,371.0
+P0073,Beauty Item 13,Beauty,971.0
+P0074,Beauty Item 14,Beauty,1007.0
+P0075,Beauty Item 15,Beauty,1207.0
+P0076,Beauty Item 16,Beauty,214.0
+P0077,Beauty Item 17,Beauty,1500.0
+P0078,Beauty Item 18,Beauty,1040.0
+P0079,Beauty Item 19,Beauty,163.0
+P0080,Beauty Item 20,Beauty,386.0
+P0081,Books Item 1,Books,279.0
+P0082,Books Item 2,Books,221.0
+P0083,Books Item 3,Books,129.0
+P0084,Books Item 4,Books,158.0
+P0085,Books Item 5,Books,106.0
+P0086,Books Item 6,Books,123.0
+P0087,Books Item 7,Books,180.0
+P0088,Books Item 8,Books,606.0
+P0089,Books Item 9,Books,318.0
+P0090,Books Item 10,Books,254.0
+P0091,Books Item 11,Books,428.0
+P0092,Books Item 12,Books,329.0
+P0093,Books Item 13,Books,134.0
+P0094,Books Item 14,Books,163.0
+P0095,Books Item 15,Books,163.0
+P0096,Books Item 16,Books,374.0
+P0097,Books Item 17,Books,276.0
+P0098,Books Item 18,Books,234.0
+P0099,Books Item 19,Books,340.0
+P0100,Books Item 20,Books,843.0
+P0101,Sports Item 1,Sports,1064.0
+P0102,Sports Item 2,Sports,2021.0
+P0103,Sports Item 3,Sports,1785.0
+P0104,Sports Item 4,Sports,3725.0
+P0105,Sports Item 5,Sports,3886.0
+P0106,Sports Item 6,Sports,3872.0
+P0107,Sports Item 7,Sports,749.0
+P0108,Sports Item 8,Sports,1619.0
+P0109,Sports Item 9,Sports,4999.0
+P0110,Sports Item 10,Sports,1312.0
+P0111,Sports Item 11,Sports,8569.0
+P0112,Sports Item 12,Sports,1245.0
+P0113,Sports Item 13,Sports,1884.0
+P0114,Sports Item 14,Sports,1753.0
+P0115,Sports Item 15,Sports,1543.0
+P0116,Sports Item 16,Sports,5566.0
+P0117,Sports Item 17,Sports,649.0
+P0118,Sports Item 18,Sports,2342.0
+P0119,Sports Item 19,Sports,2745.0
+P0120,Sports Item 20,Sports,5663.0
